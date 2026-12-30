@@ -72,7 +72,7 @@ Review `src/main/resources/application.yaml` and configure the connection and JW
 Windows PowerShell:
 
 ```powershell
-.`mvnw.cmd spring-boot:run
+.\mvnw.cmd spring-boot:run
 ```
 
 macOS / Linux:
